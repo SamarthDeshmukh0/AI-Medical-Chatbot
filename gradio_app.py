@@ -68,9 +68,9 @@ with gr.Blocks(theme=gr.themes.Soft()) as iface:
                 <img src="sushruta.jpg" alt="AI Doctor" style="max-width:100%; border-radius:12px; box-shadow: 0px 0px 10px rgba(0,0,0,0.3);">
                 <h1 style="color:#6B2E1A; margin-top:15px; font-family:'Noto Serif', serif;">🏥  AI Doctor with Vision & Voice 👨‍⚕️</h1>
                 <p style="font-size:16px; color:#4E342E; font-family:'Noto Serif', serif;">
-                    Welcome to <b>AI Doctor</b> — your friendly, virtual healthcare assistant with an Indian cultural touch.  
+                    Welcome to <b>AI Doctor</b> — your friendly, virtual healthcare assistant.  
                     Speak about your symptoms 🎤, share an image 📷, and receive instant AI-powered feedback.  
-                    Inspired by traditional Indian values of care & compassion.
+                   
                 </p>
             </div>
         </div>
@@ -105,3 +105,4 @@ with gr.Blocks(theme=gr.themes.Soft()) as iface:
 iface.launch(debug=True)
 
 # http://127.0.0.1:7860
+
